@@ -22,6 +22,10 @@ from app.services.alert import AlertService
 from app.services.batch import BatchService
 from app.services.notarize import NotarizeService
 from app.services.limit import LimitService
+from app.services.dispatch import DispatchService
+from app.services.acceptance import AcceptanceService
+from app.services.recovery import RecoveryService
+from app.services.duty import DutyService
 
 SERVICES: dict[str, BaseModuleService] = {
     "certificate": CertificateService(),
@@ -44,6 +48,10 @@ SERVICES: dict[str, BaseModuleService] = {
     "batch": BatchService(),
     "notarize": NotarizeService(),
     "limit": LimitService(),
+    "dispatch": DispatchService(),
+    "acceptance": AcceptanceService(),
+    "recovery": RecoveryService(),
+    "duty": DutyService(),
 }
 
 
